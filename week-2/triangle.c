@@ -4,27 +4,32 @@
 
 int main() {
 
-    // int side1 = 0;
-    // fgets(side1, 5, stdin);
+    char a_str[5], b_str[5], c_str[5];
+    int a = 0;
+    int b = 0;
+    int c = 0;
 
-    // int side2 = 0;
-    // fgets(side2, 5, stdin);
-    
-    // int side3 = 0;
-    // fgets(side3, 5, stdin);
+    fgets(a_str, 5, stdin);
+    fgets(b_str, 5, stdin);
+    fgets(c_str, 5, stdin);
 
-    // if (side1 == side2 && side2 == side3 && side1 == side3){
-    //     printf("equilateral\n");
-    // }
-    // else if(side1 == side2 || side2 == side3 || side1 == side3){
-    //     printf("isosceles\n");
-    // }
-    // else if(side1 != side2 && side2 != side3 && side1 != side3){
-    //     printf("scalene\n");
-    // }
-    // else {
-    //     printf("invalid\n");
-    // }
+    a = atoi(a_str);
+    b = atoi(b_str);
+    c = atoi(c_str);
 
+    if (a + b <= c || a + c <= b || c + b <= a) {
+        printf("invalid\n");
+    }  
+    else {
+        if (a == b && b == c && a == c){
+            printf("equilateral\n");
+        }
+        else if(a == b || b == c || a == c){
+            printf("isosceles\n");
+        }
+        else {
+            printf("scalene\n");
+        }
+    }
     return 0;
 }
