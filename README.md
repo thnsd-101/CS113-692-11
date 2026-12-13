@@ -5,7 +5,7 @@
 
 * git 101 review (upload to github)
 * Data types in C (int, float, char)
-* Formatting in C (%d %f %lf %c %s)
+* Formatting in C (%d %f %lf %ld)
 * Lab01
 
 ## Week 2
@@ -15,3 +15,4 @@
 * operation in C (<, >, >=, <=, !=, ==, &&, ||, !)
 * if - else function
 * while loop, for loop
+* Lab02
